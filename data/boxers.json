@@ -1,5 +1,5 @@
 {
- "generated_at": 1795855154.4617984,
+ "generated_at": 1795856458.2482073,
  "source": "Fight Night League snapshot + data/extras.json",
  "divisions": [
   {
@@ -192,6 +192,62 @@
    }
   },
   {
+   "id": "oleksandr-usyk",
+   "name": "Oleksandr Usyk",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "ua",
+   "flag": "assets/flags/ua.svg",
+   "image": "assets/portraits/oleksandr-usyk.jpg",
+   "credit": null,
+   "style": "Out-Boxer",
+   "ratings": {
+    "pow": 6,
+    "dfn": 9,
+    "tec": 10
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": 191,
+   "pro": {
+    "wins": 25,
+    "kos": 16,
+    "losses": 0,
+    "draws": 0,
+    "nc": 0,
+    "total": 25
+   },
+   "league": {
+    "elo": 1682.2,
+    "rank": 3,
+    "wins": 14,
+    "losses": 1,
+    "fights": 15,
+    "kos": 9,
+    "ko_pct": 64.3,
+    "kod": 0,
+    "form": [
+     "W",
+     "W",
+     "W",
+     "W",
+     "W"
+    ],
+    "tier": "S",
+    "subtier": "S+",
+    "tier_name": "G.O.A.T",
+    "streak": 6,
+    "p4p": 93,
+    "provisional": false,
+    "peak": 1682.2,
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
+   }
+  },
+  {
    "id": "floyd-mayweather-jr",
    "name": "Floyd Mayweather Jr.",
    "division": "WW",
@@ -214,7 +270,7 @@
    "pro": null,
    "league": {
     "elo": 1653.7,
-    "rank": 3,
+    "rank": 4,
     "wins": 6,
     "losses": 2,
     "fights": 8,
@@ -229,7 +285,7 @@
      "L"
     ],
     "tier": "S",
-    "subtier": "S+",
+    "subtier": "S",
     "tier_name": "G.O.A.T",
     "streak": -2,
     "p4p": 97,
@@ -263,7 +319,7 @@
    "pro": null,
    "league": {
     "elo": 1632.5,
-    "rank": 4,
+    "rank": 5,
     "wins": 9,
     "losses": 2,
     "fights": 11,
@@ -315,7 +371,7 @@
    "pro": null,
    "league": {
     "elo": 1632.3,
-    "rank": 5,
+    "rank": 6,
     "wins": 5,
     "losses": 2,
     "fights": 7,
@@ -336,9 +392,9 @@
     "p4p": 80,
     "provisional": false,
     "peak": 1640.7,
-    "team": "claude",
-    "teamName": "Claude",
-    "teamLogo": "assets/logos/claude.png"
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
    }
   },
   {
@@ -374,7 +430,7 @@
    },
    "league": {
     "elo": 1620.9,
-    "rank": 6,
+    "rank": 7,
     "wins": 12,
     "losses": 4,
     "fights": 16,
@@ -389,7 +445,7 @@
      "L"
     ],
     "tier": "S",
-    "subtier": "S",
+    "subtier": "S-",
     "tier_name": "G.O.A.T",
     "streak": -1,
     "p4p": 89,
@@ -433,7 +489,7 @@
    },
    "league": {
     "elo": 1620.1,
-    "rank": 7,
+    "rank": 8,
     "wins": 13,
     "losses": 7,
     "fights": 20,
@@ -457,62 +513,6 @@
     "team": "claude",
     "teamName": "Claude",
     "teamLogo": "assets/logos/claude.png"
-   }
-  },
-  {
-   "id": "oleksandr-usyk",
-   "name": "Oleksandr Usyk",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "ua",
-   "flag": "assets/flags/ua.svg",
-   "image": "assets/portraits/oleksandr-usyk.jpg",
-   "credit": null,
-   "style": "Out-Boxer",
-   "ratings": {
-    "pow": 6,
-    "dfn": 9,
-    "tec": 10
-   },
-   "estimated": false,
-   "source": "League",
-   "heightCm": 191,
-   "pro": {
-    "wins": 25,
-    "kos": 16,
-    "losses": 0,
-    "draws": 0,
-    "nc": 0,
-    "total": 25
-   },
-   "league": {
-    "elo": 1619.6,
-    "rank": 8,
-    "wins": 8,
-    "losses": 1,
-    "fights": 9,
-    "kos": 3,
-    "ko_pct": 37.5,
-    "kod": 0,
-    "form": [
-     "W",
-     "W",
-     "W",
-     "W",
-     "L"
-    ],
-    "tier": "S",
-    "subtier": "S-",
-    "tier_name": "G.O.A.T",
-    "streak": -1,
-    "p4p": 93,
-    "provisional": false,
-    "peak": 1638.3,
-    "team": "chatgpt",
-    "teamName": "ChatGPT",
-    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -569,9 +569,9 @@
     "p4p": 87,
     "provisional": false,
     "peak": 1626.4,
-    "team": "chatgpt",
-    "teamName": "ChatGPT",
-    "teamLogo": "assets/logos/chatgpt.png"
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
    }
   },
   {
@@ -1033,9 +1033,9 @@
     "p4p": 83,
     "provisional": false,
     "peak": 1534.6,
-    "team": "chatgpt",
-    "teamName": "ChatGPT",
-    "teamLogo": "assets/logos/chatgpt.png"
+    "team": "grok",
+    "teamName": "Grok",
+    "teamLogo": "assets/logos/grok.png"
    }
   },
   {
@@ -1421,9 +1421,9 @@
     "p4p": 78,
     "provisional": false,
     "peak": 1537.2,
-    "team": "grok",
-    "teamName": "Grok",
-    "teamLogo": "assets/logos/grok.png"
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
    }
   },
   {
@@ -1477,9 +1477,9 @@
     "p4p": 92,
     "provisional": false,
     "peak": 1526.7,
-    "team": "claude",
-    "teamName": "Claude",
-    "teamLogo": "assets/logos/claude.png"
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -1787,6 +1787,141 @@
    }
   },
   {
+   "id": "gavin-stephens",
+   "name": "Gavin Stephens",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": null,
+   "credit": null,
+   "style": "Boxer-Puncher",
+   "ratings": {
+    "pow": 6,
+    "dfn": 6,
+    "tec": 6
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": null,
+   "pro": null,
+   "league": {
+    "elo": 1500.0,
+    "rank": 33,
+    "wins": 0,
+    "losses": 0,
+    "fights": 0,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 0,
+    "form": [],
+    "tier": "?",
+    "subtier": "?",
+    "tier_name": "Unranked",
+    "streak": 0,
+    "p4p": 60,
+    "provisional": true,
+    "peak": 1500.0,
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
+   }
+  },
+  {
+   "id": "oscar-de-la-hoya",
+   "name": "Oscar De La Hoya",
+   "division": "WW",
+   "divisionLabel": "Welterweight",
+   "weight": "147 lb",
+   "divisionOrder": 6,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": "assets/portraits/oscar-de-la-hoya.jpg",
+   "credit": {
+    "text": "\"Oscar de la Hoya 2014 (cropped)\" by Salvation Army USA West, CC BY 2.0, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Oscar_de_la_Hoya_2014_(cropped).jpg"
+   },
+   "style": "Boxer-Puncher",
+   "ratings": {
+    "pow": 8,
+    "dfn": 6,
+    "tec": 8
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": null,
+   "pro": null,
+   "league": {
+    "elo": 1500.0,
+    "rank": 34,
+    "wins": 0,
+    "losses": 0,
+    "fights": 0,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 0,
+    "form": [],
+    "tier": "?",
+    "subtier": "?",
+    "tier_name": "Unranked",
+    "streak": 0,
+    "p4p": 89,
+    "provisional": true,
+    "peak": 1500.0,
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
+   }
+  },
+  {
+   "id": "zab-judah",
+   "name": "Zab Judah",
+   "division": "WW",
+   "divisionLabel": "Welterweight",
+   "weight": "147 lb",
+   "divisionOrder": 6,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": "assets/portraits/zab-judah.jpg",
+   "credit": {
+    "text": "\"Zab Judah\" by Robert Brizel, Public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Zab_Judah.jpg"
+   },
+   "style": "Boxer-Puncher",
+   "ratings": {
+    "pow": 7,
+    "dfn": 6,
+    "tec": 7
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": null,
+   "pro": null,
+   "league": {
+    "elo": 1500.0,
+    "rank": 35,
+    "wins": 0,
+    "losses": 0,
+    "fights": 0,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 0,
+    "form": [],
+    "tier": "?",
+    "subtier": "?",
+    "tier_name": "Unranked",
+    "streak": 0,
+    "p4p": 78,
+    "provisional": true,
+    "peak": 1500.0,
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
+   }
+  },
+  {
    "id": "jordan-dennett",
    "name": "Jordan Dennett",
    "division": "LHW",
@@ -1809,7 +1944,7 @@
    "pro": null,
    "league": {
     "elo": 1496.6,
-    "rank": 33,
+    "rank": 36,
     "wins": 5,
     "losses": 3,
     "fights": 8,
@@ -1865,7 +2000,7 @@
    },
    "league": {
     "elo": 1495.2,
-    "rank": 34,
+    "rank": 37,
     "wins": 5,
     "losses": 6,
     "fights": 11,
@@ -1917,7 +2052,7 @@
    "pro": null,
    "league": {
     "elo": 1493.2,
-    "rank": 35,
+    "rank": 38,
     "wins": 1,
     "losses": 2,
     "fights": 3,
@@ -1967,7 +2102,7 @@
    "pro": null,
    "league": {
     "elo": 1493.2,
-    "rank": 36,
+    "rank": 39,
     "wins": 1,
     "losses": 1,
     "fights": 2,
@@ -2023,7 +2158,7 @@
    },
    "league": {
     "elo": 1491.9,
-    "rank": 37,
+    "rank": 40,
     "wins": 3,
     "losses": 3,
     "fights": 6,
@@ -2082,7 +2217,7 @@
    },
    "league": {
     "elo": 1487.9,
-    "rank": 38,
+    "rank": 41,
     "wins": 6,
     "losses": 7,
     "fights": 13,
@@ -2134,7 +2269,7 @@
    "pro": null,
    "league": {
     "elo": 1487.8,
-    "rank": 39,
+    "rank": 42,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2151,9 +2286,9 @@
     "p4p": 72,
     "provisional": true,
     "peak": 1500.0,
-    "team": "gemini",
-    "teamName": "Gemini",
-    "teamLogo": "assets/logos/gemini.png"
+    "team": "grok",
+    "teamName": "Grok",
+    "teamLogo": "assets/logos/grok.png"
    }
   },
   {
@@ -2189,7 +2324,7 @@
    },
    "league": {
     "elo": 1487.3,
-    "rank": 40,
+    "rank": 43,
     "wins": 1,
     "losses": 2,
     "fights": 3,
@@ -2246,7 +2381,7 @@
    },
    "league": {
     "elo": 1487.2,
-    "rank": 41,
+    "rank": 44,
     "wins": 4,
     "losses": 4,
     "fights": 8,
@@ -2267,9 +2402,9 @@
     "p4p": 91,
     "provisional": false,
     "peak": 1560.0,
-    "team": "gemini",
-    "teamName": "Gemini",
-    "teamLogo": "assets/logos/gemini.png"
+    "team": "claude",
+    "teamName": "Claude",
+    "teamLogo": "assets/logos/claude.png"
    }
   },
   {
@@ -2295,7 +2430,7 @@
    "pro": null,
    "league": {
     "elo": 1485.7,
-    "rank": 42,
+    "rank": 45,
     "wins": 1,
     "losses": 2,
     "fights": 3,
@@ -2342,7 +2477,7 @@
    "pro": null,
    "league": {
     "elo": 1484.0,
-    "rank": 43,
+    "rank": 46,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2394,7 +2529,7 @@
    },
    "league": {
     "elo": 1482.6,
-    "rank": 44,
+    "rank": 47,
     "wins": 4,
     "losses": 8,
     "fights": 12,
@@ -2443,7 +2578,7 @@
    "pro": null,
    "league": {
     "elo": 1482.1,
-    "rank": 45,
+    "rank": 48,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2488,7 +2623,7 @@
    "pro": null,
    "league": {
     "elo": 1482.1,
-    "rank": 46,
+    "rank": 49,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2533,7 +2668,7 @@
    "pro": null,
    "league": {
     "elo": 1481.5,
-    "rank": 47,
+    "rank": 50,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2550,9 +2685,9 @@
     "p4p": 62,
     "provisional": true,
     "peak": 1500.0,
-    "team": "grok",
-    "teamName": "Grok",
-    "teamLogo": "assets/logos/grok.png"
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -2578,7 +2713,7 @@
    "pro": null,
    "league": {
     "elo": 1481.2,
-    "rank": 48,
+    "rank": 51,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2595,9 +2730,9 @@
     "p4p": 84,
     "provisional": true,
     "peak": 1500.0,
-    "team": "claude",
-    "teamName": "Claude",
-    "teamLogo": "assets/logos/claude.png"
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
    }
   },
   {
@@ -2631,7 +2766,7 @@
    },
    "league": {
     "elo": 1481.1,
-    "rank": 49,
+    "rank": 52,
     "wins": 2,
     "losses": 4,
     "fights": 6,
@@ -2680,7 +2815,7 @@
    "pro": null,
    "league": {
     "elo": 1480.6,
-    "rank": 50,
+    "rank": 53,
     "wins": 1,
     "losses": 2,
     "fights": 3,
@@ -2727,7 +2862,7 @@
    "pro": null,
    "league": {
     "elo": 1480.1,
-    "rank": 51,
+    "rank": 54,
     "wins": 2,
     "losses": 4,
     "fights": 6,
@@ -2748,9 +2883,9 @@
     "p4p": 96,
     "provisional": false,
     "peak": 1540.0,
-    "team": "codex",
-    "teamName": "Codex",
-    "teamLogo": "assets/logos/codex.png"
+    "team": "claude",
+    "teamName": "Claude",
+    "teamLogo": "assets/logos/claude.png"
    }
   },
   {
@@ -2786,7 +2921,7 @@
    },
    "league": {
     "elo": 1480.0,
-    "rank": 52,
+    "rank": 55,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2834,7 +2969,7 @@
    "pro": null,
    "league": {
     "elo": 1480.0,
-    "rank": 53,
+    "rank": 56,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2882,7 +3017,7 @@
    "pro": null,
    "league": {
     "elo": 1479.4,
-    "rank": 54,
+    "rank": 57,
     "wins": 3,
     "losses": 4,
     "fights": 7,
@@ -2934,7 +3069,7 @@
    "pro": null,
    "league": {
     "elo": 1477.7,
-    "rank": 55,
+    "rank": 58,
     "wins": 0,
     "losses": 1,
     "fights": 1,
@@ -2954,62 +3089,6 @@
     "team": "codex",
     "teamName": "Codex",
     "teamLogo": "assets/logos/codex.png"
-   }
-  },
-  {
-   "id": "jack-dempsey",
-   "name": "Jack Dempsey",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "us",
-   "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/jack-dempsey.jpg",
-   "credit": {
-    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
-    "url": ""
-   },
-   "style": "Swarmer",
-   "ratings": {
-    "pow": 9,
-    "dfn": 5,
-    "tec": 6
-   },
-   "estimated": false,
-   "source": "League",
-   "heightCm": 185,
-   "pro": {
-    "wins": 68,
-    "kos": 53,
-    "losses": 6,
-    "draws": 10,
-    "nc": 0,
-    "total": 84
-   },
-   "league": {
-    "elo": 1476.9,
-    "rank": 56,
-    "wins": 0,
-    "losses": 2,
-    "fights": 2,
-    "kos": 0,
-    "ko_pct": null,
-    "kod": 0,
-    "form": [
-     "L",
-     "L"
-    ],
-    "tier": "C",
-    "subtier": "C+",
-    "tier_name": "Olympic",
-    "streak": -2,
-    "p4p": 84,
-    "provisional": true,
-    "peak": 1500.0,
-    "team": "gemini",
-    "teamName": "Gemini",
-    "teamLogo": "assets/logos/gemini.png"
    }
   },
   {
@@ -3035,7 +3114,7 @@
    "pro": null,
    "league": {
     "elo": 1475.2,
-    "rank": 57,
+    "rank": 59,
     "wins": 1,
     "losses": 1,
     "fights": 2,
@@ -3053,52 +3132,6 @@
     "p4p": 66,
     "provisional": true,
     "peak": 1515.2,
-    "team": "gemini",
-    "teamName": "Gemini",
-    "teamLogo": "assets/logos/gemini.png"
-   }
-  },
-  {
-   "id": "sonny-liston",
-   "name": "Sonny Liston",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "us",
-   "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/sonny-liston.jpg",
-   "credit": null,
-   "style": "Slugger",
-   "ratings": {
-    "pow": 9,
-    "dfn": 6,
-    "tec": 6
-   },
-   "estimated": false,
-   "source": "League",
-   "heightCm": 185,
-   "pro": null,
-   "league": {
-    "elo": 1472.4,
-    "rank": 58,
-    "wins": 0,
-    "losses": 2,
-    "fights": 2,
-    "kos": 0,
-    "ko_pct": null,
-    "kod": 1,
-    "form": [
-     "L",
-     "L"
-    ],
-    "tier": "C",
-    "subtier": "C+",
-    "tier_name": "Olympic",
-    "streak": -2,
-    "p4p": 82,
-    "provisional": true,
-    "peak": 1500.0,
     "team": "gemini",
     "teamName": "Gemini",
     "teamLogo": "assets/logos/gemini.png"
@@ -3135,7 +3168,7 @@
    },
    "league": {
     "elo": 1471.1,
-    "rank": 59,
+    "rank": 60,
     "wins": 2,
     "losses": 3,
     "fights": 5,
@@ -3194,7 +3227,7 @@
    },
    "league": {
     "elo": 1470.6,
-    "rank": 60,
+    "rank": 61,
     "wins": 3,
     "losses": 5,
     "fights": 8,
@@ -3243,62 +3276,6 @@
    "pro": null,
    "league": {
     "elo": 1468.9,
-    "rank": 61,
-    "wins": 0,
-    "losses": 2,
-    "fights": 2,
-    "kos": 0,
-    "ko_pct": null,
-    "kod": 0,
-    "form": [
-     "L",
-     "L"
-    ],
-    "tier": "C",
-    "subtier": "C",
-    "tier_name": "Olympic",
-    "streak": -2,
-    "p4p": 50,
-    "provisional": true,
-    "peak": 1500.0,
-    "team": "codex",
-    "teamName": "Codex",
-    "teamLogo": "assets/logos/codex.png"
-   }
-  },
-  {
-   "id": "andy-ruiz-jr",
-   "name": "Andy Ruiz Jr.",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "mx",
-   "flag": "assets/flags/mx.svg",
-   "image": "assets/portraits/andy-ruiz-jr.jpg",
-   "credit": {
-    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
-    "url": ""
-   },
-   "style": "Swarmer",
-   "ratings": {
-    "pow": 7,
-    "dfn": 5,
-    "tec": 7
-   },
-   "estimated": false,
-   "source": "League",
-   "heightCm": 188,
-   "pro": {
-    "wins": 35,
-    "kos": 22,
-    "losses": 3,
-    "draws": 1,
-    "nc": 0,
-    "total": 39
-   },
-   "league": {
-    "elo": 1468.7,
     "rank": 62,
     "wins": 0,
     "losses": 2,
@@ -3311,10 +3288,10 @@
      "L"
     ],
     "tier": "C",
-    "subtier": "C",
+    "subtier": "C+",
     "tier_name": "Olympic",
     "streak": -2,
-    "p4p": 72,
+    "p4p": 50,
     "provisional": true,
     "peak": 1500.0,
     "team": "codex",
@@ -3360,11 +3337,68 @@
      "L"
     ],
     "tier": "C",
-    "subtier": "C",
+    "subtier": "C+",
     "tier_name": "Olympic",
     "streak": -2,
     "p4p": 86,
     "provisional": true,
+    "peak": 1500.0,
+    "team": "claude",
+    "teamName": "Claude",
+    "teamLogo": "assets/logos/claude.png"
+   }
+  },
+  {
+   "id": "jack-dempsey",
+   "name": "Jack Dempsey",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": "assets/portraits/jack-dempsey.jpg",
+   "credit": {
+    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
+    "url": ""
+   },
+   "style": "Swarmer",
+   "ratings": {
+    "pow": 9,
+    "dfn": 5,
+    "tec": 6
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": 185,
+   "pro": {
+    "wins": 68,
+    "kos": 53,
+    "losses": 6,
+    "draws": 10,
+    "nc": 0,
+    "total": 84
+   },
+   "league": {
+    "elo": 1464.7,
+    "rank": 64,
+    "wins": 0,
+    "losses": 3,
+    "fights": 3,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 1,
+    "form": [
+     "L",
+     "L",
+     "L"
+    ],
+    "tier": "C",
+    "subtier": "C",
+    "tier_name": "Olympic",
+    "streak": -3,
+    "p4p": 84,
+    "provisional": false,
     "peak": 1500.0,
     "team": "gemini",
     "teamName": "Gemini",
@@ -3394,7 +3428,7 @@
    "pro": null,
    "league": {
     "elo": 1461.8,
-    "rank": 64,
+    "rank": 65,
     "wins": 1,
     "losses": 3,
     "fights": 4,
@@ -3449,7 +3483,7 @@
    },
    "league": {
     "elo": 1461.3,
-    "rank": 65,
+    "rank": 66,
     "wins": 0,
     "losses": 2,
     "fights": 2,
@@ -3473,39 +3507,29 @@
    }
   },
   {
-   "id": "joe-frazier",
-   "name": "Joe Frazier",
+   "id": "sonny-liston",
+   "name": "Sonny Liston",
    "division": "HW",
    "divisionLabel": "Heavyweight",
    "weight": "200+ lb",
    "divisionOrder": 12,
    "country": "us",
    "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/joe-frazier.jpg",
-   "credit": {
-    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
-    "url": ""
-   },
-   "style": "Swarmer",
+   "image": "assets/portraits/sonny-liston.jpg",
+   "credit": null,
+   "style": "Slugger",
    "ratings": {
     "pow": 9,
     "dfn": 6,
-    "tec": 7
+    "tec": 6
    },
    "estimated": false,
    "source": "League",
-   "heightCm": 182,
-   "pro": {
-    "wins": 32,
-    "kos": 27,
-    "losses": 4,
-    "draws": 1,
-    "nc": 0,
-    "total": 37
-   },
+   "heightCm": 185,
+   "pro": null,
    "league": {
-    "elo": 1460.8,
-    "rank": 66,
+    "elo": 1460.9,
+    "rank": 67,
     "wins": 0,
     "losses": 3,
     "fights": 3,
@@ -3521,12 +3545,12 @@
     "subtier": "C",
     "tier_name": "Olympic",
     "streak": -3,
-    "p4p": 87,
+    "p4p": 82,
     "provisional": false,
     "peak": 1500.0,
-    "team": "chatgpt",
-    "teamName": "ChatGPT",
-    "teamLogo": "assets/logos/chatgpt.png"
+    "team": "gemini",
+    "teamName": "Gemini",
+    "teamLogo": "assets/logos/gemini.png"
    }
   },
   {
@@ -3555,7 +3579,7 @@
    "pro": null,
    "league": {
     "elo": 1460.4,
-    "rank": 67,
+    "rank": 68,
     "wins": 1,
     "losses": 3,
     "fights": 4,
@@ -3578,65 +3602,6 @@
     "team": "grok",
     "teamName": "Grok",
     "teamLogo": "assets/logos/grok.png"
-   }
-  },
-  {
-   "id": "anthony-joshua",
-   "name": "Anthony Joshua",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "gb",
-   "flag": "assets/flags/gb.svg",
-   "image": "assets/portraits/anthony-joshua.jpg",
-   "credit": {
-    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
-    "url": ""
-   },
-   "style": "Boxer-Puncher",
-   "ratings": {
-    "pow": 9,
-    "dfn": 5,
-    "tec": 7
-   },
-   "estimated": false,
-   "source": "League",
-   "heightCm": 198,
-   "pro": {
-    "wins": 30,
-    "kos": 27,
-    "losses": 4,
-    "draws": 0,
-    "nc": 0,
-    "total": 34
-   },
-   "league": {
-    "elo": 1458.5,
-    "rank": 68,
-    "wins": 1,
-    "losses": 4,
-    "fights": 5,
-    "kos": 1,
-    "ko_pct": 100.0,
-    "kod": 3,
-    "form": [
-     "W",
-     "L",
-     "L",
-     "L",
-     "L"
-    ],
-    "tier": "C",
-    "subtier": "C",
-    "tier_name": "Olympic",
-    "streak": -4,
-    "p4p": 80,
-    "provisional": false,
-    "peak": 1520.0,
-    "team": "claude",
-    "teamName": "Claude",
-    "teamLogo": "assets/logos/claude.png"
    }
   },
   {
@@ -3676,7 +3641,7 @@
      "L"
     ],
     "tier": "C",
-    "subtier": "C-",
+    "subtier": "C",
     "tier_name": "Olympic",
     "streak": -2,
     "p4p": 60,
@@ -3688,52 +3653,60 @@
    }
   },
   {
-   "id": "rocky-marciano",
-   "name": "Rocky Marciano",
+   "id": "andy-ruiz-jr",
+   "name": "Andy Ruiz Jr.",
    "division": "HW",
    "divisionLabel": "Heavyweight",
    "weight": "200+ lb",
    "divisionOrder": 12,
-   "country": "us",
-   "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/rocky-marciano.jpg",
+   "country": "mx",
+   "flag": "assets/flags/mx.svg",
+   "image": "assets/portraits/andy-ruiz-jr.jpg",
    "credit": {
-    "text": "\"Rocky Marciano (cropped)\" by Associated Press, Public domain, via Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Rocky_Marciano_(cropped).jpg"
+    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
+    "url": ""
    },
    "style": "Swarmer",
    "ratings": {
-    "pow": 9,
+    "pow": 7,
     "dfn": 5,
-    "tec": 5
+    "tec": 7
    },
    "estimated": false,
    "source": "League",
-   "heightCm": 180,
-   "pro": null,
+   "heightCm": 188,
+   "pro": {
+    "wins": 35,
+    "kos": 22,
+    "losses": 3,
+    "draws": 1,
+    "nc": 0,
+    "total": 39
+   },
    "league": {
-    "elo": 1455.7,
+    "elo": 1458.0,
     "rank": 70,
     "wins": 0,
-    "losses": 2,
-    "fights": 2,
+    "losses": 3,
+    "fights": 3,
     "kos": 0,
     "ko_pct": null,
-    "kod": 0,
+    "kod": 1,
     "form": [
+     "L",
      "L",
      "L"
     ],
     "tier": "C",
-    "subtier": "C-",
+    "subtier": "C",
     "tier_name": "Olympic",
-    "streak": -2,
-    "p4p": 87,
-    "provisional": true,
+    "streak": -3,
+    "p4p": 72,
+    "provisional": false,
     "peak": 1500.0,
-    "team": "chatgpt",
-    "teamName": "ChatGPT",
-    "teamLogo": "assets/logos/chatgpt.png"
+    "team": "codex",
+    "teamName": "Codex",
+    "teamLogo": "assets/logos/codex.png"
    }
   },
   {
@@ -3773,7 +3746,7 @@
      "L"
     ],
     "tier": "C",
-    "subtier": "C-",
+    "subtier": "C",
     "tier_name": "Olympic",
     "streak": -1,
     "p4p": 90,
@@ -3826,9 +3799,67 @@
     "p4p": 60,
     "provisional": false,
     "peak": 1500.0,
-    "team": "codex",
-    "teamName": "Codex",
-    "teamLogo": "assets/logos/codex.png"
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
+   }
+  },
+  {
+   "id": "joe-frazier",
+   "name": "Joe Frazier",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": "assets/portraits/joe-frazier.jpg",
+   "credit": {
+    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
+    "url": ""
+   },
+   "style": "Swarmer",
+   "ratings": {
+    "pow": 9,
+    "dfn": 6,
+    "tec": 7
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": 182,
+   "pro": {
+    "wins": 32,
+    "kos": 27,
+    "losses": 4,
+    "draws": 1,
+    "nc": 0,
+    "total": 37
+   },
+   "league": {
+    "elo": 1450.9,
+    "rank": 73,
+    "wins": 0,
+    "losses": 4,
+    "fights": 4,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 3,
+    "form": [
+     "L",
+     "L",
+     "L",
+     "L"
+    ],
+    "tier": "C",
+    "subtier": "C-",
+    "tier_name": "Olympic",
+    "streak": -4,
+    "p4p": 87,
+    "provisional": false,
+    "peak": 1500.0,
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -3864,7 +3895,7 @@
    },
    "league": {
     "elo": 1449.9,
-    "rank": 73,
+    "rank": 74,
     "wins": 1,
     "losses": 4,
     "fights": 5,
@@ -3921,7 +3952,7 @@
    },
    "league": {
     "elo": 1449.3,
-    "rank": 74,
+    "rank": 75,
     "wins": 0,
     "losses": 2,
     "fights": 2,
@@ -3942,6 +3973,65 @@
     "team": "grok",
     "teamName": "Grok",
     "teamLogo": "assets/logos/grok.png"
+   }
+  },
+  {
+   "id": "anthony-joshua",
+   "name": "Anthony Joshua",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "gb",
+   "flag": "assets/flags/gb.svg",
+   "image": "assets/portraits/anthony-joshua.jpg",
+   "credit": {
+    "text": "Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide)",
+    "url": ""
+   },
+   "style": "Boxer-Puncher",
+   "ratings": {
+    "pow": 9,
+    "dfn": 5,
+    "tec": 7
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": 198,
+   "pro": {
+    "wins": 30,
+    "kos": 27,
+    "losses": 4,
+    "draws": 0,
+    "nc": 0,
+    "total": 34
+   },
+   "league": {
+    "elo": 1449.1,
+    "rank": 76,
+    "wins": 1,
+    "losses": 5,
+    "fights": 6,
+    "kos": 1,
+    "ko_pct": 100.0,
+    "kod": 4,
+    "form": [
+     "L",
+     "L",
+     "L",
+     "L",
+     "L"
+    ],
+    "tier": "C",
+    "subtier": "C-",
+    "tier_name": "Olympic",
+    "streak": -5,
+    "p4p": 80,
+    "provisional": false,
+    "peak": 1520.0,
+    "team": "claude",
+    "teamName": "Claude",
+    "teamLogo": "assets/logos/claude.png"
    }
   },
   {
@@ -3970,7 +4060,7 @@
    "pro": null,
    "league": {
     "elo": 1448.7,
-    "rank": 75,
+    "rank": 77,
     "wins": 0,
     "losses": 2,
     "fights": 2,
@@ -3991,6 +4081,56 @@
     "team": "gemini",
     "teamName": "Gemini",
     "teamLogo": "assets/logos/gemini.png"
+   }
+  },
+  {
+   "id": "rocky-marciano",
+   "name": "Rocky Marciano",
+   "division": "HW",
+   "divisionLabel": "Heavyweight",
+   "weight": "200+ lb",
+   "divisionOrder": 12,
+   "country": "us",
+   "flag": "assets/flags/us.svg",
+   "image": "assets/portraits/rocky-marciano.jpg",
+   "credit": {
+    "text": "\"Rocky Marciano (cropped)\" by Associated Press, Public domain, via Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/File:Rocky_Marciano_(cropped).jpg"
+   },
+   "style": "Swarmer",
+   "ratings": {
+    "pow": 9,
+    "dfn": 5,
+    "tec": 5
+   },
+   "estimated": false,
+   "source": "League",
+   "heightCm": 180,
+   "pro": null,
+   "league": {
+    "elo": 1446.8,
+    "rank": 78,
+    "wins": 0,
+    "losses": 3,
+    "fights": 3,
+    "kos": 0,
+    "ko_pct": null,
+    "kod": 1,
+    "form": [
+     "L",
+     "L",
+     "L"
+    ],
+    "tier": "C",
+    "subtier": "C-",
+    "tier_name": "Olympic",
+    "streak": -3,
+    "p4p": 87,
+    "provisional": false,
+    "peak": 1500.0,
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -4019,7 +4159,7 @@
    "pro": null,
    "league": {
     "elo": 1446.3,
-    "rank": 76,
+    "rank": 79,
     "wins": 0,
     "losses": 3,
     "fights": 3,
@@ -4074,7 +4214,7 @@
    },
    "league": {
     "elo": 1446.2,
-    "rank": 77,
+    "rank": 80,
     "wins": 2,
     "losses": 3,
     "fights": 5,
@@ -4130,7 +4270,7 @@
    },
    "league": {
     "elo": 1444.8,
-    "rank": 78,
+    "rank": 81,
     "wins": 3,
     "losses": 4,
     "fights": 7,
@@ -4182,7 +4322,7 @@
    "pro": null,
    "league": {
     "elo": 1444.7,
-    "rank": 79,
+    "rank": 82,
     "wins": 1,
     "losses": 5,
     "fights": 6,
@@ -4241,7 +4381,7 @@
    },
    "league": {
     "elo": 1442.2,
-    "rank": 80,
+    "rank": 83,
     "wins": 0,
     "losses": 3,
     "fights": 3,
@@ -4291,7 +4431,7 @@
    "pro": null,
    "league": {
     "elo": 1433.3,
-    "rank": 81,
+    "rank": 84,
     "wins": 0,
     "losses": 3,
     "fights": 3,
@@ -4346,7 +4486,7 @@
    },
    "league": {
     "elo": 1423.4,
-    "rank": 82,
+    "rank": 85,
     "wins": 2,
     "losses": 3,
     "fights": 5,
@@ -4402,7 +4542,7 @@
    },
    "league": {
     "elo": 1422.7,
-    "rank": 83,
+    "rank": 86,
     "wins": 2,
     "losses": 4,
     "fights": 6,
@@ -4458,7 +4598,7 @@
    },
    "league": {
     "elo": 1420.0,
-    "rank": 84,
+    "rank": 87,
     "wins": 0,
     "losses": 2,
     "fights": 2,
@@ -4476,9 +4616,9 @@
     "p4p": 91,
     "provisional": true,
     "peak": 1500.0,
-    "team": "codex",
-    "teamName": "Codex",
-    "teamLogo": "assets/logos/codex.png"
+    "team": "chatgpt",
+    "teamName": "ChatGPT",
+    "teamLogo": "assets/logos/chatgpt.png"
    }
   },
   {
@@ -4511,7 +4651,7 @@
    },
    "league": {
     "elo": 1417.7,
-    "rank": 85,
+    "rank": 88,
     "wins": 0,
     "losses": 2,
     "fights": 2,
@@ -4567,7 +4707,7 @@
    },
    "league": {
     "elo": 1408.4,
-    "rank": 86,
+    "rank": 89,
     "wins": 1,
     "losses": 5,
     "fights": 6,
@@ -4619,7 +4759,7 @@
    "pro": null,
    "league": {
     "elo": 1405.0,
-    "rank": 87,
+    "rank": 90,
     "wins": 1,
     "losses": 4,
     "fights": 5,
@@ -4675,7 +4815,7 @@
    },
    "league": {
     "elo": 1386.9,
-    "rank": 88,
+    "rank": 91,
     "wins": 1,
     "losses": 8,
     "fights": 9,
@@ -4723,58 +4863,6 @@
    },
    "estimated": true,
    "source": "Legend",
-   "heightCm": null,
-   "pro": null,
-   "league": null
-  },
-  {
-   "id": "oscar-de-la-hoya",
-   "name": "Oscar De La Hoya",
-   "division": "WW",
-   "divisionLabel": "Welterweight",
-   "weight": "147 lb",
-   "divisionOrder": 6,
-   "country": "us",
-   "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/oscar-de-la-hoya.jpg",
-   "credit": {
-    "text": "\"Oscar de la Hoya 2014 (cropped)\" by Salvation Army USA West, CC BY 2.0, via Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Oscar_de_la_Hoya_2014_(cropped).jpg"
-   },
-   "style": "Boxer-Puncher",
-   "ratings": {
-    "pow": 8,
-    "dfn": 7,
-    "tec": 9
-   },
-   "estimated": true,
-   "source": "Game roster",
-   "heightCm": null,
-   "pro": null,
-   "league": null
-  },
-  {
-   "id": "zab-judah",
-   "name": "Zab Judah",
-   "division": "WW",
-   "divisionLabel": "Welterweight",
-   "weight": "147 lb",
-   "divisionOrder": 6,
-   "country": "us",
-   "flag": "assets/flags/us.svg",
-   "image": "assets/portraits/zab-judah.jpg",
-   "credit": {
-    "text": "\"Zab Judah\" by Robert Brizel, Public domain, via Wikimedia Commons",
-    "url": "https://commons.wikimedia.org/wiki/File:Zab_Judah.jpg"
-   },
-   "style": "Boxer-Puncher",
-   "ratings": {
-    "pow": 7,
-    "dfn": 7,
-    "tec": 8
-   },
-   "estimated": true,
-   "source": "Game roster",
    "heightCm": null,
    "pro": null,
    "league": null
@@ -4844,29 +4932,6 @@
     "pow": 8,
     "dfn": 5,
     "tec": 5
-   },
-   "estimated": true,
-   "source": "Game roster",
-   "heightCm": null,
-   "pro": null,
-   "league": null
-  },
-  {
-   "id": "gavin-stephens",
-   "name": "Gavin Stephens",
-   "division": "HW",
-   "divisionLabel": "Heavyweight",
-   "weight": "200+ lb",
-   "divisionOrder": 12,
-   "country": "gb",
-   "flag": "assets/flags/gb.svg",
-   "image": null,
-   "credit": null,
-   "style": "Boxer-Puncher",
-   "ratings": {
-    "pow": 6,
-    "dfn": 7,
-    "tec": 7
    },
    "estimated": true,
    "source": "Game roster",
