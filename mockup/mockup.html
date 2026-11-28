@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Roster Builder Mockup</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/app.css">
+</head><body>
+<header class="topbar"><div class="in">
+  <a class="brand" href="#"><i></i><span>FIGHT NIGHT <b>FOREVER</b> <span class="long">ROSTER BUILDER</span></span></a>
+  <nav class="tabs"><a class="pill on" href="#">Build</a><a class="pill gold" href="#">Saved</a><a class="pill violet" href="#">League ↗</a></nav>
+</div></header>
+<main class="wrap">
+  <div class="pagetitle">Choose your corner<small>MOCKUP · static sample built from the real components and data</small></div>
+  <section class="panel stage" id="stage">
+    <div class="stagehead">
+      <input class="rname" value="Midnight Murderers' Row" aria-label="Roster name">
+      <div class="actions"><button class="pill">Save</button><button class="pill sky">Share</button><button class="pill violet">Ask Corner-man</button><button class="pill red">Clear</button></div>
+    </div>
+    <div class="lineup" id="lineup" role="list"></div>
+    <div class="teambar" id="teambar"></div>
+  </section>
+  <div class="main">
+    <section>
+      <div class="toolbar">
+        <input class="field" type="search" placeholder="Search name, nation, style, class…" aria-label="Search">
+        <select class="field"><option>All weights</option></select><select class="field"><option>All styles</option></select>
+        <select class="field"><option>All tiers</option></select><select class="field"><option>Sort: Overall</option></select>
+        <span class="cnt" id="cnt"></span>
+      </div>
+      <div class="grid" id="grid"></div>
+    </section>
+    <aside class="side">
+      <div class="panel" id="spot"></div>
+      <div class="panel ai">
+        <div class="head"><div class="av">🥊</div><div><div class="ph">Corner-man</div><small>Your AI trainer: ask for a team or who to add</small></div></div>
+        <div class="themes"><button>⚖️ Balanced</button><button>💥 Knockout artists</button><button>🛡️ Iron chins</button><button>🏆 Legends</button><button>🐺 Underdogs</button><button>🎲 Surprise me</button></div>
+        <div class="ask"><input class="field" placeholder="e.g. mexican legends under 400 OVR" value="who should I add?"><button class="pill">Ask</button></div>
+        <div class="log" id="log"></div>
+      </div>
+    </aside>
+  </div>
+</main>
+<script type="module">
+import { enrich, teamSummary, ROSTER_SIZE } from '../js/stats.js';
+import { card, slot, teamSheet, sheet, pickRow } from '../js/ui/components.js';
+import { recommend } from '../js/assistant.js';
+const data = await (await fetch('../data/boxers.json')).json();
+for (const b of data.boxers) { b.image = b.image && '../' + b.image; b.flag = b.flag && '../' + b.flag; }
+const lib = data.boxers.map(b => enrich(b, data.styles));
+const byId = new Map(lib.map(b => [b.id, b]));
+const roster = ['terence-crawford', 'gennadiy-golovkin', 'tyson-fury', null, null];
+const team = roster.map(id => id && byId.get(id));
+lineup.innerHTML = team.map((b, i) => slot(b, i)).join('');
+teambar.innerHTML = teamSheet(teamSummary(team));
+const shown = lib.slice(0, 18).concat(lib.filter(b => !b.image).slice(0, 2));
+grid.innerHTML = shown.map(b => card(b, { inRoster: roster.includes(b.id), spot: b.id === 'oleksandr-usyk' })).join('');
+cnt.textContent = `${lib.length} boxers`;
+spot.innerHTML = sheet(byId.get('oleksandr-usyk'), data.styles, { full: false });
+const recs = recommend(lib, roster, { n: 3 });
+log.innerHTML = `<div class="msg me">who should I add?</div><div class="msg">Your party's weak spot is <b>${{pow:'power',dfn:'defence',tec:'technique'}[teamSummary(team).weakest]}</b>. Here's who I'd add next:<div class="picks">${recs.map(r => pickRow(byId.get(r.id), r.reasons.join(' · '))).join('')}</div><div class="row"><button class="pill">Fill remaining slots</button><button class="pill violet">Reroll</button></div></div>`;
+document.body.dataset.ready = '1';
+</script>
+</body></html>

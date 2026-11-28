@@ -1,0 +1,20 @@
+{
+  "_about": "Boxers added on top of the league roster so the library reaches its target size. The league snapshot always wins: if one of these names starts fighting in the league, build_data.py uses the league entry and ignores this one. ratings are the game's 1-10 scale. estimated=true means the numbers are our estimate, not read off the game's own sheet; the UI says so. image is a filename in the league portraits folder, or null for a silhouette.",
+  "target": 100,
+  "boxers": [
+    {"name": "Wladimir Klitschko", "division": "HW", "country": "ua", "image": "wladimir-klitschko.jpg", "ratings": {"pow": 9, "dfn": 8, "tec": 8}, "height_cm": 198, "source": "Legend", "estimated": true},
+    {"name": "Oscar De La Hoya", "division": "WW", "country": "us", "image": "oscar-de-la-hoya.jpg", "ratings": {"pow": 8, "dfn": 7, "tec": 9}, "height_cm": 179, "source": "Game roster", "estimated": true},
+    {"name": "Zab Judah", "division": "WW", "country": "us", "image": "zab-judah.jpg", "ratings": {"pow": 7, "dfn": 7, "tec": 8}, "height_cm": 170, "source": "Game roster", "estimated": true},
+    {"name": "Conor Benn", "division": "WW", "country": "gb", "image": "conor-benn.jpg", "ratings": {"pow": 8, "dfn": 6, "tec": 6}, "height_cm": 173, "source": "Game roster", "estimated": true},
+    {"name": "Kobe Nichols", "division": "HW", "country": "us", "image": null, "ratings": {"pow": 7, "dfn": 6, "tec": 6}, "source": "Game roster", "estimated": true},
+    {"name": "Dwight Cooper", "division": "HW", "country": "us", "image": null, "ratings": {"pow": 8, "dfn": 5, "tec": 5}, "source": "Game roster", "estimated": true},
+    {"name": "Gavin Stephens", "division": "HW", "country": "gb", "image": null, "ratings": {"pow": 6, "dfn": 7, "tec": 7}, "source": "Game roster", "estimated": true},
+    {"name": "Mike Walker", "division": "MW", "country": "us", "image": null, "ratings": {"pow": 6, "dfn": 6, "tec": 7}, "source": "Game roster", "estimated": true},
+    {"name": "Archie Moore", "division": "LHW", "country": "us", "image": null, "ratings": {"pow": 9, "dfn": 8, "tec": 9}, "height_cm": 180, "source": "Legend", "estimated": true},
+    {"name": "Henry Armstrong", "division": "FW", "country": "us", "image": null, "ratings": {"pow": 8, "dfn": 6, "tec": 8}, "height_cm": 166, "source": "Legend", "estimated": true},
+    {"name": "Salvador Sánchez", "division": "FW", "country": "mx", "image": null, "ratings": {"pow": 8, "dfn": 8, "tec": 9}, "height_cm": 170, "source": "Legend", "estimated": true},
+    {"name": "Marco Antonio Barrera", "division": "FW", "country": "mx", "image": null, "ratings": {"pow": 8, "dfn": 7, "tec": 8}, "height_cm": 170, "source": "Legend", "estimated": true},
+    {"name": "Erik Morales", "division": "FW", "country": "mx", "image": null, "ratings": {"pow": 8, "dfn": 6, "tec": 8}, "height_cm": 173, "source": "Legend", "estimated": true},
+    {"name": "Juan Manuel Márquez", "division": "LW", "country": "mx", "image": null, "ratings": {"pow": 8, "dfn": 8, "tec": 9}, "height_cm": 170, "source": "Legend", "estimated": true}
+  ]
+}

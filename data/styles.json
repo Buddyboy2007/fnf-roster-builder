@@ -1,0 +1,34 @@
+{
+  "_about": "Known fighting styles, keyed by name exactly as the roster spells it. Anyone not listed gets a style derived from their power/defence/technique ratings (see build_data.py derive_style). Valid styles are the keys of 'classes'.",
+  "classes": {
+    "Swarmer":         {"rpg": "Berserker",  "blurb": "Walks you down and never lets you breathe."},
+    "Slugger":         {"rpg": "Juggernaut", "blurb": "One clean shot ends the night."},
+    "Out-Boxer":       {"rpg": "Ranger",     "blurb": "Owns the distance with the jab and the feet."},
+    "Boxer-Puncher":   {"rpg": "Paladin",    "blurb": "Skill and power in equal measure."},
+    "Counter-Puncher": {"rpg": "Duelist",    "blurb": "Makes you miss, then makes you pay."}
+  },
+  "fighters": {
+    "Mike Tyson": "Swarmer", "Joe Frazier": "Swarmer", "Rocky Marciano": "Swarmer", "Jack Dempsey": "Swarmer",
+    "Julio César Chávez": "Swarmer", "Roberto Durán": "Swarmer", "Manny Pacquiao": "Swarmer", "Ricky Hatton": "Swarmer",
+    "Andy Ruiz Jr.": "Swarmer", "David Benavidez": "Swarmer", "Floyd Patterson": "Swarmer", "Adonis Creed": "Swarmer",
+    "Henry Armstrong": "Swarmer", "Gennadiy Golovkin": "Swarmer",
+    "George Foreman": "Slugger", "Old George Foreman": "Slugger", "Deontay Wilder": "Slugger", "Sonny Liston": "Slugger",
+    "Artur Beterbiev": "Slugger", "Francis Ngannou": "Slugger", "Jake Paul": "Slugger", "Zhilei Zhang": "Slugger",
+    "Daniel Dubois": "Slugger", "Balrog": "Slugger", "Conor Benn": "Slugger",
+    "Muhammad Ali": "Out-Boxer", "Erislandy Lara": "Out-Boxer", "Shakur Stevenson": "Out-Boxer", "Vasiliy Lomachenko": "Out-Boxer",
+    "Tyson Fury": "Out-Boxer", "Oleksandr Usyk": "Out-Boxer", "Dmitry Bivol": "Out-Boxer", "Wladimir Klitschko": "Out-Boxer",
+    "Devin Haney": "Out-Boxer", "Dudley": "Out-Boxer", "Ronald Wright": "Out-Boxer",
+    "Floyd Mayweather Jr.": "Counter-Puncher", "Pernell Whitaker": "Counter-Puncher", "James Toney": "Counter-Puncher",
+    "Bernard Hopkins": "Counter-Puncher", "Canelo Álvarez": "Counter-Puncher", "Roy Jones Jr.": "Counter-Puncher",
+    "Gervonta Davis": "Counter-Puncher", "Jack Johnson": "Counter-Puncher", "Conor McGregor": "Counter-Puncher",
+    "Ryan Garcia": "Counter-Puncher", "Juan Manuel Márquez": "Counter-Puncher", "Archie Moore": "Counter-Puncher",
+    "Sugar Ray Leonard": "Boxer-Puncher", "Sugar Ray Robinson": "Boxer-Puncher", "Thomas Hearns": "Boxer-Puncher",
+    "Marvin Hagler": "Boxer-Puncher", "Terence Crawford": "Boxer-Puncher", "Lennox Lewis": "Boxer-Puncher",
+    "Vitali Klitschko": "Boxer-Puncher", "Naoya Inoue": "Boxer-Puncher", "Evander Holyfield": "Boxer-Puncher",
+    "Joe Louis": "Boxer-Puncher", "Anthony Joshua": "Boxer-Puncher", "Oscar De La Hoya": "Boxer-Puncher",
+    "Zab Judah": "Boxer-Puncher", "Miguel Cotto": "Boxer-Puncher", "Shane Mosley": "Boxer-Puncher",
+    "Errol Spence Jr.": "Boxer-Puncher", "Teofimo Lopez": "Boxer-Puncher", "Sergey Kovalev": "Boxer-Puncher",
+    "Jaron Ennis": "Boxer-Puncher", "Ryu": "Boxer-Puncher", "Ken": "Swarmer", "Salvador Sánchez": "Counter-Puncher",
+    "Marco Antonio Barrera": "Boxer-Puncher", "Erik Morales": "Swarmer"
+  }
+}

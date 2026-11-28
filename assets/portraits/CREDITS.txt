@@ -1,0 +1,75 @@
+canelo-alvarez.jpg - "Saúl Álvarez" by Box Azteca, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Saúl_Álvarez.png (cropped and resized)
+tyson-fury.jpg - "Tyson Fury at Place Bell, Laval Quebec, Canada - Dec 16 2017" by Mike DiDomizio, CC BY-SA 4.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg (cropped and resized)
+wladimir-klitschko.jpg - "Volodymyr Klychko (Vladimir Klitschko) ... Munich Security Conference ... 2023" by MSC/Kuhlmann, CC BY 3.0 DE, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Volodymyr_Klychko_(Vladimir_Klitschko)_of_Ukraine_at_the_59th_Munich_Security_Conference_in_Munich_on_17_February_2023_-_(cropped).jpg (cropped and resized)
+gennadiy-golovkin.jpg - "Gennady Golovkin 2017" by Box Azteca, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Gennady_Golovkin_2017.png (cropped and resized)
+Lead images of each fighter's English Wikipedia article (fetched 2026-11-20 via the pageimages API; licences are per-file on each article's image page, resized to 500px wide):
+andy-ruiz-jr, anthony-joshua, danny-jacobs, david-benavidez, deontay-wilder, dmitry-bivol, floyd-patterson, jack-dempsey, jack-johnson, jaron-ennis, joe-frazier, sergey-kovalev, terence-crawford, thomas-hearns, vitali-klitschko
+daniel-dubois.jpg - "Daniel Dubois walkout (cropped)" by Editor083, CC BY 4.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Daniel_Dubois_walkout_(cropped).jpg (cropped and resized, metadata removed)
+peter-manfredo-jr.jpg - "PeteManfredoJr2.0.JPG" by Priscila, LGPL, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:PeteManfredoJr2.0.JPG (unmodified apart from format conversion)
+Added 2026-11-21 (Wikipedia lead images and Commons files; authors and licences as listed on each file page):
+conor-mcgregor.jpg - "Conor McGregor 2025" by U.S. Secretary of Defense, Public domain, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Conor_McGregor_2025.jpeg (cropped and resized, metadata removed)
+devin-haney.jpg - "Devin Haney in 2024" by MILLION DOLLAZ WORTH OF GAME, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Devin_Haney_in_2024.jpg (cropped and resized, metadata removed)
+erislandy-lara.jpg - "Erislandy Lara" by Larry Burton on Picasa Web Albums, CC BY-SA 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Erislandy_Lara.jpg (cropped and resized, metadata removed)
+errol-spence-jr.jpg - "Errol Spence Jr. in 2023" by MILLION DOLLAZ WORTH OF GAME, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Errol_Spence_Jr._in_2023.jpg (cropped and resized, metadata removed)
+francis-ngannou.jpg - "Francis Ngannou 2023 (cropped)" by Mike Tyson, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Francis_Ngannou_2023_(cropped).png (cropped and resized, metadata removed)
+gervonta-davis.jpg - "Gervonta Davis in 2023" by MILLION DOLLAZ WORTH OF GAME, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Gervonta_Davis_in_2023.jpg (cropped and resized, metadata removed)
+james-toney.jpg - "James Toney" by stoyan vassev on Flickr, CC BY-SA 2.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:James_Toney.jpg (cropped and resized, metadata removed)
+janibek-alimkhanuly.jpg - "Janibek Alimkhanuly" by Boxrec, CC0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Janibek_Alimkhanuly.jpg (cropped and resized, metadata removed)
+miguel-cotto.jpg - "Miguel Cotto" by Chamber of Fear, CC BY-SA 2.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Miguel_Cotto.jpg (cropped and resized, metadata removed)
+oscar-de-la-hoya.jpg - "Oscar de la Hoya 2014 (cropped)" by Salvation Army USA West, CC BY 2.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Oscar_de_la_Hoya_2014_(cropped).jpg (cropped and resized, metadata removed)
+ricky-hatton.jpg - "Ricky Hatton 2009" by SamboD, CC BY 2.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Ricky_Hatton_2009.jpg (cropped and resized, metadata removed)
+rocky-marciano.jpg - "Rocky Marciano (cropped)" by Associated Press, Public domain, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Rocky_Marciano_(cropped).jpg (cropped and resized, metadata removed)
+ryan-garcia.jpg - "RYAN GARCIA" by Ryan Garcia, CC BY-SA 4.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:RYAN_GARCIA.jpg (cropped and resized, metadata removed)
+shakur-stevenson.jpg - "Shakur Stevenson in 2023" by MILLION DOLLAZ WORTH OF GAME, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Shakur_Stevenson_in_2023.jpg (cropped and resized, metadata removed)
+shane-mosley.jpg - "'Sugar' Shane Mosley 2018 by Glenn Francis" by Toglenn, CC BY-SA 4.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:'Sugar'_Shane_Mosley_2018_by_Glenn_Francis.jpg (cropped and resized, metadata removed)
+sugar-ray-leonard.jpg - "Sugar Ray Leonard" by Kingkongphoto & www.celebrity-photos.com from Laurel Maryland, USA, CC BY-SA 2.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Sugar_Ray_Leonard.jpg (cropped and resized, metadata removed)
+teofimo-lopez.jpg - "Teofimo Lopez" by CHAMPSIDE, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Teofimo_Lopez.jpg (cropped and resized, metadata removed)
+vasiliy-lomachenko.jpg - "Vasyl Lomachenko portrait 3×4" by unknown author (cropped from a group photo of Ukrainian Olympic boxers),_Усик,_Берінчик_(позаду),_Ломаченко,_Гво, CC BY-SA 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Vasyl_Lomachenko_portrait_3×4.jpg (cropped and resized, metadata removed)
+vergil-ortiz-jr.jpg - "Vergil Ortiz Jr and Cris Cyborg 031621(cropped)" by PistonsFan2223, CC BY-SA 4.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Vergil_Ortiz_Jr_and_Cris_Cyborg_031621(cropped).jpg (cropped and resized, metadata removed)
+yuriorkis-gamboa.jpg - "Yuriorkis Gamboa" by unknown author, CC BY-SA 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Yuriorkis_Gamboa.jpg (cropped and resized, metadata removed)
+zab-judah.jpg - "Zab Judah" by Robert Brizel, Public domain, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Zab_Judah.jpg (cropped and resized, metadata removed)
+zhilei-zhang.jpg - "Zhilei Zhang 2021" by China News Service, CC BY 3.0, via Wikimedia Commons
+  https://commons.wikimedia.org/wiki/File:Zhilei_Zhang_2021.jpg (cropped and resized, metadata removed)
+In-game renders (2026-11-21): no freely licensed photo exists for these, so each is the boxer's head model from Fight Night Forever's select screen (EA Sports), captured from the game and cropped:
+  conor-benn, jai-opetaia, jermain-taylor, jesse-rodriguez, junto-nakatani, lamont-roach-jr, moses-itauma, pernell-whitaker, ricardo-alvarez, ronald-wright, sebastian-fundora
+
+# Street Fighter characters (2026-11-22): official Capcom art, via the Street Fighter Wiki (streetfighter.fandom.com).
+# Each from the character's first game, per the user: SF2 for Ryu/Ken/Balrog, SF3 for Dudley, SFV for Ed.
+ryu.jpg                 Ryu-sf2-portrait.gif (Street Fighter II VS-screen portrait), nearest-neighbour upscale
+ken.jpg                 Ken-sf2-portrait.gif (Street Fighter II VS-screen portrait), nearest-neighbour upscale
+balrog-shaw.jpg         BalrogPortraitSFIIDT.jpg (Street Fighter II Dash/Turbo artwork)
+dudley-williams-jr.jpg  Dudley3sportrait.gif (Street Fighter III: 3rd Strike select portrait)
+ed-braddock.jpg         EdHUD.png (Street Fighter V portrait)
+
+In-game renders (2026-11-23, user asked for in-game pictures of the Chileans): Fight Night Forever select-screen head models (EA Sports), captured and cropped:
+  arturo-godoy (replaces the Wikimedia photo, kept as arturo-godoy.jpg.bak-wikimedia), marcial-carrion
+  lance-dennett, eric-dennett, jordan-dennett, rupert-dennett (2026-11-23, same select-screen capture)
+
+naoya-inoue.jpg         Naoya_Inoue_20230302suports_03.jpg, 内閣官房内閣広報室 (Cabinet Public Relations Office, Japan), CC BY 4.0, via Wikimedia Commons (2026-11-26)

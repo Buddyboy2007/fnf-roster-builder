@@ -1,0 +1,12 @@
+[Unit]
+Description=Publish the FNF roster builder every 10 minutes
+
+[Timer]
+OnBootSec=3min
+OnUnitActiveSec=10min
+Persistent=true
+AccuracySec=30s
+Unit=fnf-roster-builder.service
+
+[Install]
+WantedBy=timers.target
