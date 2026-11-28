@@ -56,7 +56,7 @@ const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function main() {
   const srv = await serve();
-  const base = `http://127.0.0.1:${srv.address().port}/`;
+  const base = process.env.E2E_BASE || `http://127.0.0.1:${srv.address().port}/`; // E2E_BASE=https://… tests a published copy
   const { proc, wsUrl, prof } = await launch();
   const cdp = await CDP.open(wsUrl);
   await rm(SHOTS, { recursive: true, force: true }); await mkdir(SHOTS, { recursive: true });

@@ -71,7 +71,7 @@ The e2e run starts its own server on a free port and runs every flow at desktop 
 - no horizontal overflow
 - no console errors
 
-Screenshots land in `tests/e2e/shots/`. Set `CHROME=/path/to/chrome` if Chrome is not on `PATH` as `google-chrome-stable`.
+Screenshots land in `tests/e2e/shots/`. `E2E_BASE=https://buddyboy2007.github.io/fnf-roster-builder/ npm run test:e2e` runs the same suite against the published site. Set `CHROME=/path/to/chrome` if Chrome is not on `PATH` as `google-chrome-stable`.
 
 ## Layout
 
